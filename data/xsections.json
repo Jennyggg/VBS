@@ -1,0 +1,20 @@
+{
+    "WZto2L2Q_TuneCP5_13p6TeV_powheg-pythia8":7.568,
+    "WZtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8":15.87,
+    "ZZto2L2Q_TuneCP5_13p6TeV_powheg-pythia8":6.788,
+    "WWtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8":48.94,
+    "WtoLNu-2Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8":67710.0,
+    "DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8":20950.0,
+    "DYto2L-2Jets_MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8":6688.0,
+    "TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8":762.1,
+    "TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8":762.1,
+    "ZTo2LZTo2JJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.0159,
+    "WplusTo2JWminusToLNuJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.9107,
+    "WplusToLNuWminusTo2JJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.9114,
+    "WminusToLNuZTo2JJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.1000,
+    "WplusToLNuZTo2JJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.1825,
+    "WminusTo2JZTo2LJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.0298,
+    "WminusToLNuWminusTo2JJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.0326,
+    "WplusTo2JZTo2LJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.0540,
+    "WplusToLNuWplusTo2JJJ_dipoleRecoil_EWK_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8":0.0879
+}
